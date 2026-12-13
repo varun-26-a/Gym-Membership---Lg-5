@@ -1,0 +1,14 @@
+{
+  "name": "gym-membership",
+  "version": "1.0.0",
+  "description": "Gym Membership REST API (BDF group project, LG5, Brief 15)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "seed": "node scripts/seedAdmin.js" },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.4.0"
+  }
+}
